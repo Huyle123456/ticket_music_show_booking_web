@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SOUNDWAVE 2026 - The Ultimate Music Festival Experience. August 15-16 at My Dinh Stadium, Hanoi. 50+ International & Vietnamese Artists. Book Your Tickets Now!">
+    <meta name="keywords" content="music festival, concert, Live music, SOUNDWAVE, Hanoi, Vietnam 2026">
+    <meta name="author" content="SOUNDWAVE Events">
+    <meta property="og:title" content="SOUNDWAVE 2026 - Ultimate Music Festival">
+    <meta property="og:description" content="The biggest music festival in Vietnam. 50+ artists, 2 days of non-stop music. August 15-16 at My Dinh Stadium.">
+    <meta property="og:image" content="images/SOUNDWAVE-og-image.jpg">
+    <meta property="og:url" content="https://soundwave2026.com">
+    <meta property="og:type" content="website">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "SOUNDWAVE 2026",
+        "description": "The Ultimate Music Festival Experience with 50+ International & Vietnamese Artists",
+        "startDate": "2026-08-15",
+        "endDate": "2026-08-16",
+        "eventAttendanceMode": "OfflineEventAttendanceMode",
+        "eventStatus": "ScheduledEvent",
+        "location": {
+            "@type": "Place",
+            "name": "My Dinh National Stadium",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Hanoi",
+                "addressCountry": "VN"
+            }
+        },
+        "organizer": {
+            "@type": "Organization",
+            "name": "SOUNDWAVE Events",
+            "url": "https://soundwave2026.com"
+        },
+        "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "VND",
+            "lowPrice": "990000",
+            "highPrice": "5900000"
+        }
+    }
+    </script>
+
+    <title>SOUNDWAVE 2026 - The Ultimate Music Festival</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader" role="status" aria-label="Loading">
+        <div class="loader-inner">
+            <div class="loader-bar"></div>
+            <div class="loader-text">
+                <span class="loader-percent">0</span>%
+            </div>
+            <div class="loader-tagline">LOADING MUSIC EXPERIENCE...</div>
+        </div>
+    </div>
+
+    <!-- Floating Particles -->
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+        <div class="nav-logo">
+            <span class="logo-text">SOUND<span class="logo-accent">WAVE</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#lineup" class="nav-link" data-text="LINEUP">LINEUP</a></li>
+            <li><a href="#tickets" class="nav-link" data-text="TICKETS">TICKETS</a></li>
+            <li><a href="#venue" class="nav-link" data-text="VENUE">VENUE</a></li>
+            <li><a href="#faq" class="nav-link" data-text="FAQ">FAQ</a></li>
+        </ul>
+        <a href="#tickets" class="nav-cta">BUY TICKETS</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero" role="banner">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-gradient-1"></div>
+            <div class="hero-gradient-2"></div>
+            <div class="hero-gradient-3"></div>
+            <div class="hero-grid"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>FESTIVAL 2026</span>
+            </div>
+
+            <h1 class="hero-title">
+                <div class="title-line">
+                    <span class="title-word" data-char-split>SOUND</span>
+                </div>
+                <div class="title-line">
+                    <span class="title-word accent" data-char-split>WAVE</span>
+                </div>
+            </h1>
+
+            <div class="hero-info">
+                <div class="hero-date">
+                    <div class="info-label">DATES</div>
+                    <time class="info-value" datetime="2026-08-15/2026-08-16">AUG 15-16, 2026</time>
+                </div>
+                <div class="hero-divider"></div>
+                <div class="hero-location">
+                    <div class="info-label">LOCATION</div>
+                    <address class="info-value">MY DINH STADIUM, HANOI</address>
+                </div>
+            </div>
+
+            <div class="hero-cta-group">
+                <a href="#tickets" class="btn btn-primary">
+                    <span class="btn-text">BUY TICKETS NOW</span>
+                    <span class="btn-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </span>
+                    <span class="btn-bg"></span>
+                </a>
+                <a href="#lineup" class="btn btn-outline">
+                    <span class="btn-text">VIEW LINEUP</span>
+                    <span class="btn-bg"></span>
+                </a>
+            </div>
+
+            <div class="hero-scroll-indicator">
+                <div class="scroll-line"></div>
+                <span>SCROLL</span>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="hero-float float-1" aria-hidden="true">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <circle cx="30" cy="30" r="28" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                <circle cx="30" cy="30" r="20" stroke="rgba(168,85,247,0.2)" stroke-width="1"/>
+                <circle cx="30" cy="30" r="12" fill="rgba(168,85,247,0.1)"/>
+            </svg>
+        </div>
+        <div class="hero-float float-2" aria-hidden="true">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                <rect x="10" y="10" width="60" height="60" rx="8" stroke="rgba(236,72,153,0.3)" stroke-width="1" transform="rotate(45 40 40)"/>
+            </svg>
+        </div>
+        <div class="hero-float float-3" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <polygon points="20,2 38,38 2,38" stroke="rgba(59,130,246,0.4)" stroke-width="1" fill="rgba(59,130,246,0.05)"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Marquee Section -->
+    <section class="marquee-section" aria-label="Featured information">
+        <div class="marquee-track">
+            <div class="marquee-content" aria-hidden="true">
+                <span>SOUNDWAVE 2026</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>AUGUST 15-16</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>HANOI</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>2 DAYS</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>50+ ARTISTS</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>SOUNDWAVE 2026</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>AUGUST 15-16</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>HANOI</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>2 DAYS</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>50+ ARTISTS</span>
+                <span class="marquee-dot">&#9670;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lineup Section -->
+    <section class="lineup" id="lineup" aria-label="Artist Lineup">
+        <div class="section-header">
+            <span class="section-tag">FEATURED ARTISTS</span>
+            <h2 class="section-title">
+                <span class="title-reveal">LINE-UP</span>
+            </h2>
+            <p class="section-desc">Experience performances from Vietnam's top stars and international headliners</p>
+        </div>
+
+        <div class="lineup-grid" role="list">
+            <article class="lineup-card headliner" data-artist="01" role="listitem">
+                <div class="card-img-wrapper">
+                    <img src="images/sontung.jpg" alt="Son Tung M-TP" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">01</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">HEADLINER</span>
+                    <h3 class="card-name">Son Tung M-TP</h3>
+                    <p class="card-detail">Day 1 &bullet; Main Stage &bullet; 21:00</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </article>
+
+            <article class="lineup-card headliner" data-artist="02" role="listitem">
+                <div class="card-img-wrapper">
+                    <img src="images/packpink.jpg" alt="BLACKPINK" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">02</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">HEADLINER</span>
+                    <h3 class="card-name">BLACKPINK</h3>
+                    <p class="card-detail">Day 2 &bullet; Main Stage &bullet; 21:00</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </article>
+
+            <article class="lineup-card" data-artist="03" role="listitem">
+                <div class="card-img-wrapper">
+                    <img src="images/denvau.jpg" alt="Den Vau" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">03</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">SPECIAL GUEST</span>
+                    <h3 class="card-name">Den Vau</h3>
+                    <p class="card-detail">Day 1 &bullet; Main Stage &bullet; 19:30</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </article>
+
+            <article class="lineup-card" data-artist="04" role="listitem">
+                <div class="card-img-wrapper">
+                    <img src="images/hoangthuylinh.jpg" alt="Hoang Thuy Linh" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">04</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">SPECIAL GUEST</span>
+                    <h3 class="card-name">Hoang Thuy Linh</h3>
+                    <p class="card-detail">Day 2 &bullet; Main Stage &bullet; 19:30</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </article>
+
+            <article class="lineup-card" data-artist="05" role="listitem">
+                <div class="card-img-wrapper">
+                    <img src="images/toctien.jpg" alt="Tocs Tien" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">05</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">PERFORMER</span>
+                    <h3 class="card-name">Tocs Tien</h3>
+                    <p class="card-detail">Day 1 &bullet; Stage B &bullet; 18:00</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </article>
+
+            <article class="lineup-card" data-artist="06" role="listitem">
+                <div class="card-img-wrapper">
+                    <img src="images/jack.jpg" alt="Jack - J97" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">06</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">PERFORMER</span>
+                    <h3 class="card-name">Jack - J97</h3>
+                    <p class="card-detail">Day 2 &bullet; Stage B &bullet; 18:00</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </article>
+        </div>
+
+        <div class="lineup-more">
+            <span>AND 50+ MORE ARTISTS</span>
+            <div class="lineup-more-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience" aria-label="Festival Features">
+        <div class="section-header">
+            <span class="section-tag">EXPERIENCE</span>
+            <h2 class="section-title">
+                <span class="title-reveal">MORE THAN</span>
+                <span class="title-reveal accent">MUSIC</span>
+            </h2>
+        </div>
+
+        <div class="exp-grid" role="list">
+            <article class="exp-card" role="listitem">
+                <div class="exp-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="24" cy="24" r="20"/>
+                        <path d="M24 14v10l7 7"/>
+                    </svg>
+                </div>
+                <h3>2 Days of Explosion</h3>
+                <p>24 hours of non-stop music with 3 stages running simultaneously</p>
+            </article>
+
+            <article class="exp-card" role="listitem">
+                <div class="exp-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 36V20l12-8 12 8v16"/>
+                        <path d="M20 36V28h8v8"/>
+                    </svg>
+                </div>
+                <h3>Grand Stage Production</h3>
+                <p>World-class sound & lighting systems, 360° LED displays</p>
+            </article>
+
+            <article class="exp-card" role="listitem">
+                <div class="exp-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M24 4l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z"/>
+                    </svg>
+                </div>
+                <h3>Entertainment & Dining</h3>
+                <p>Food court with 50+ vendors, photo zones and exciting activities</p>
+            </article>
+
+            <article class="exp-card" role="listitem">
+                <div class="exp-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="8" y="8" width="32" height="32" rx="4"/>
+                        <path d="M18 28l4 4 8-8"/>
+                    </svg>
+                </div>
+                <h3>Smart Ticketing</h3>
+                <p>Quick check-in with QR codes, NFC wristbands & event app</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section" aria-label="Event countdown">
+        <div class="countdown-bg" aria-hidden="true">
+            <div class="countdown-gradient"></div>
+        </div>
+        <div class="countdown-content">
+            <h2 class="countdown-title">COUNTDOWN</h2>
+            <div class="countdown" id="countdown" role="timer">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days" aria-label="Days">00</span>
+                    <span class="countdown-label">DAYS</span>
+                </div>
+                <div class="countdown-sep" aria-hidden="true">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours" aria-label="Hours">00</span>
+                    <span class="countdown-label">HOURS</span>
+                </div>
+                <div class="countdown-sep" aria-hidden="true">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes" aria-label="Minutes">00</span>
+                    <span class="countdown-label">MINUTES</span>
+                </div>
+                <div class="countdown-sep" aria-hidden="true">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds" aria-label="Seconds">00</span>
+                    <span class="countdown-label">SECONDS</span>
+                </div>
+            </div>
+            <p class="countdown-note">Limited tickets - Don't miss out!</p>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section class="tickets" id="tickets" aria-label="Ticket pricing">
+        <div class="section-header">
+            <span class="section-tag">CHOOSE YOUR EXPERIENCE</span>
+            <h2 class="section-title">
+                <span class="title-reveal">TICKET PRICING</span>
+            </h2>
+            <p class="section-desc">Multiple ticket tiers for every budget and preference</p>
+        </div>
+
+        <div class="tickets-grid" role="list">
+            <article class="ticket-card" data-tier="standard" role="listitem">
+                <div class="ticket-header">
+                    <span class="ticket-tier">STANDARD</span>
+                    <div class="ticket-price">
+                        <span class="price-currency">VND</span>
+                        <span class="price-amount">990K</span>
+                    </div>
+                    <span class="ticket-per">/1 Day</span>
+                </div>
+                <ul class="ticket-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        General Admission Area
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Access to 2 Stages
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        QR Code E-Ticket
+                    </li>
+                    <li class="disabled">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#475569" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                        VIP Lounge Access
+                    </li>
+                    <li class="disabled">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#475569" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                        Meet & Greet
+                    </li>
+                </ul>
+                <a href="#" class="ticket-btn">
+                    <span>SELECT THIS TICKET</span>
+                    <span class="ticket-btn-bg"></span>
+                </a>
+                <span class="ticket-remaining">2,450 Tickets Left</span>
+            </article>
+
+            <article class="ticket-card featured" data-tier="vip" role="listitem">
+                <div class="ticket-popular">MOST POPULAR</div>
+                <div class="ticket-header">
+                    <span class="ticket-tier">VIP</span>
+                    <div class="ticket-price">
+                        <span class="price-currency">VND</span>
+                        <span class="price-amount">2.5M</span>
+                    </div>
+                    <span class="ticket-per">/1 Day</span>
+                </div>
+                <ul class="ticket-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        VIP Front Row Seating
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Access to All Stages
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        VIP Lounge & Bar
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Exclusive Merchandise
+                    </li>
+                    <li class="disabled">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#475569" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                        Meet & Greet
+                    </li>
+                </ul>
+                <a href="#" class="ticket-btn primary">
+                    <span>SELECT THIS TICKET</span>
+                    <span class="ticket-btn-bg"></span>
+                </a>
+                <span class="ticket-remaining hot">Only 890 Left - Selling Fast!</span>
+            </article>
+
+            <article class="ticket-card" data-tier="vvip" role="listitem">
+                <div class="ticket-header">
+                    <span class="ticket-tier">VVIP DIAMOND</span>
+                    <div class="ticket-price">
+                        <span class="price-currency">VND</span>
+                        <span class="price-amount">5.9M</span>
+                    </div>
+                    <span class="ticket-per">/2 Days</span>
+                </div>
+                <ul class="ticket-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Premium Front Row Seats
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        All VIP Benefits
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Artist Meet & Greet
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Backstage Tour
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        VIP Transportation
+                    </li>
+                </ul>
+                <a href="#" class="ticket-btn">
+                    <span>SELECT THIS TICKET</span>
+                    <span class="ticket-btn-bg"></span>
+                </a>
+                <span class="ticket-remaining hot">Only 120 Tickets!</span>
+            </article>
+        </div>
+
+        <div class="tickets-combo">
+            <div class="combo-badge">SAVE 20%</div>
+            <p>Buy 2-Day Standard Combo for just <strong>1.590M VND</strong> (Save 390K)</p>
+            <a href="#" class="btn btn-primary">BUY COMBO NOW</a>
+        </div>
+    </section>
+
+    <!-- Venue Section -->
+    <section class="venue" id="venue" aria-label="Event venue information">
+        <div class="section-header">
+            <span class="section-tag">LOCATION</span>
+            <h2 class="section-title">
+                <span class="title-reveal">MY DINH</span>
+                <span class="title-reveal accent">STADIUM</span>
+            </h2>
+        </div>
+
+        <div class="venue-content">
+            <div class="venue-map">
+                <figure class="venue-map-placeholder">
+                    <div class="map-pin">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            <circle cx="12" cy="9" r="2.5"/>
+                        </svg>
+                    </div>
+                    <div class="map-rings">
+                        <div class="map-ring"></div>
+                        <div class="map-ring"></div>
+                        <div class="map-ring"></div>
+                    </div>
+                    <figcaption class="map-label">My Dinh National Stadium</figcaption>
+                </figure>
+            </div>
+            <div class="venue-details">
+                <div class="venue-detail-item">
+                    <span class="detail-icon" aria-hidden="true">📍</span>
+                    <div>
+                        <h4>Address</h4>
+                        <address>Le Duc Tho Street, My Dinh, Nam Tu Liem, Hanoi</address>
+                    </div>
+                </div>
+                <div class="venue-detail-item">
+                    <span class="detail-icon" aria-hidden="true">🚗</span>
+                    <div>
+                        <h4>Transportation</h4>
+                        <p>Free Parking, Shuttle Bus from City Center</p>
+                    </div>
+                </div>
+                <div class="venue-detail-item">
+                    <span class="detail-icon" aria-hidden="true">🕐</span>
+                    <div>
+                        <h4>Schedule</h4>
+                        <p>Gates Open 15:00 - Event Ends 23:00 Daily</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq" aria-label="Frequently asked questions">
+        <div class="section-header">
+            <span class="section-tag">HELPFUL INFORMATION</span>
+            <h2 class="section-title">
+                <span class="title-reveal">FAQ</span>
+            </h2>
+        </div>
+
+        <dl class="faq-list" role="region" aria-label="Questions and answers">
+            <div class="faq-item">
+                <dt>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What is the maximum number of tickets I can purchase?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </dt>
+                <dd class="faq-answer" hidden>
+                    <p>Each account can purchase up to 4 tickets per tier. For bulk purchases, please contact our hotline for assistance.</p>
+                </dd>
+            </div>
+            <div class="faq-item">
+                <dt>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What is your refund policy?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </dt>
+                <dd class="faq-answer" hidden>
+                    <p>Tickets can be refunded before August 1st, 2026 with a 10% processing fee. After that date, tickets cannot be refunded but can be transferred to another person.</p>
+                </dd>
+            </div>
+            <div class="faq-item">
+                <dt>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Are there age restrictions?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </dt>
+                <dd class="faq-answer" hidden>
+                    <p>The event is for ages 12 and up. Attendees under 16 must be accompanied by an adult.</p>
+                </dd>
+            </div>
+            <div class="faq-item">
+                <dt>
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What items are allowed into the venue?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </button>
+                </dt>
+                <dd class="faq-answer" hidden>
+                    <p>You may bring phones, wallets, and empty water bottles. Outside food, professional cameras, and hazardous items are not permitted.</p>
+                </dd>
+            </div>
+        </dl>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="final-cta" aria-label="Final call to action">
+        <div class="final-cta-bg" aria-hidden="true">
+            <div class="cta-gradient-1"></div>
+            <div class="cta-gradient-2"></div>
+        </div>
+        <div class="final-cta-content">
+            <h2 class="final-cta-title">
+                <span class="title-reveal">READY TO</span>
+                <span class="title-reveal accent">EXPLODE?</span>
+            </h2>
+            <p class="final-cta-desc">Over 30,000 fans have already booked their tickets. Don't be left behind!</p>
+            <a href="#tickets" class="btn btn-primary btn-large">
+                <span class="btn-text">GET YOUR TICKETS NOW - FROM 990K</span>
+                <span class="btn-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </span>
+                <span class="btn-bg"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="logo-text">SOUND<span class="logo-accent">WAVE</span></span>
+                <p>Vietnam's Premier Music Festival 2026</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>EVENT</h4>
+                    <ul role="list">
+                        <li><a href="#">Full Lineup</a></li>
+                        <li><a href="#">Schedule</a></li>
+                        <li><a href="#">Event Map</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>SUPPORT</h4>
+                    <ul role="list">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>FOLLOW</h4>
+                    <ul role="list">
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">TikTok</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SOUNDWAVE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

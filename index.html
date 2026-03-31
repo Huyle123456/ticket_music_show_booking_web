@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOUNDWAVE 2026 - Đại Nhạc Hội</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <div class="loader-bar"></div>
+            <div class="loader-text">
+                <span class="loader-percent">0</span>%
+            </div>
+            <div class="loader-tagline">ĐANG TẢI TRẢI NGHIỆM ÂM NHẠC...</div>
+        </div>
+    </div>
+
+    <!-- Floating Particles -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-logo">
+            <span class="logo-text">SOUND<span class="logo-accent">WAVE</span></span>
+        </div>
+        <div class="nav-links">
+            <a href="#lineup" class="nav-link" data-text="LINE-UP">LINE-UP</a>
+            <a href="#tickets" class="nav-link" data-text="VÉ">VÉ</a>
+            <a href="#venue" class="nav-link" data-text="ĐỊA ĐIỂM">ĐỊA ĐIỂM</a>
+            <a href="#faq" class="nav-link" data-text="FAQ">FAQ</a>
+        </div>
+        <a href="#tickets" class="nav-cta">MUA VÉ NGAY</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient-1"></div>
+            <div class="hero-gradient-2"></div>
+            <div class="hero-gradient-3"></div>
+            <div class="hero-grid"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>ĐẠI NHẠC HỘI 2026</span>
+            </div>
+
+            <h1 class="hero-title">
+                <div class="title-line">
+                    <span class="title-word" data-char-split>SOUND</span>
+                </div>
+                <div class="title-line">
+                    <span class="title-word accent" data-char-split>WAVE</span>
+                </div>
+            </h1>
+
+            <div class="hero-info">
+                <div class="hero-date">
+                    <div class="info-label">NGÀY</div>
+                    <div class="info-value">15-16.08.2026</div>
+                </div>
+                <div class="hero-divider"></div>
+                <div class="hero-location">
+                    <div class="info-label">ĐỊA ĐIỂM</div>
+                    <div class="info-value">SVĐ MỸ ĐÌNH, HÀ NỘI</div>
+                </div>
+            </div>
+
+            <div class="hero-cta-group">
+                <a href="#tickets" class="btn btn-primary">
+                    <span class="btn-text">MUA VÉ NGAY</span>
+                    <span class="btn-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </span>
+                    <span class="btn-bg"></span>
+                </a>
+                <a href="#lineup" class="btn btn-outline">
+                    <span class="btn-text">XEM LINE-UP</span>
+                    <span class="btn-bg"></span>
+                </a>
+            </div>
+
+            <div class="hero-scroll-indicator">
+                <div class="scroll-line"></div>
+                <span>CUỘN XUỐNG</span>
+            </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="hero-float float-1">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                <circle cx="30" cy="30" r="28" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                <circle cx="30" cy="30" r="20" stroke="rgba(168,85,247,0.2)" stroke-width="1"/>
+                <circle cx="30" cy="30" r="12" fill="rgba(168,85,247,0.1)"/>
+            </svg>
+        </div>
+        <div class="hero-float float-2">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+                <rect x="10" y="10" width="60" height="60" rx="8" stroke="rgba(236,72,153,0.3)" stroke-width="1" transform="rotate(45 40 40)"/>
+            </svg>
+        </div>
+        <div class="hero-float float-3">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <polygon points="20,2 38,38 2,38" stroke="rgba(59,130,246,0.4)" stroke-width="1" fill="rgba(59,130,246,0.05)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Marquee Section -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>SOUNDWAVE 2026</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>15-16 THÁNG 8</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>HÀ NỘI</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>2 NGÀY</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>50+ NGHỆ SĨ</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>SOUNDWAVE 2026</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>15-16 THÁNG 8</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>HÀ NỘI</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>2 NGÀY</span>
+                <span class="marquee-dot">&#9670;</span>
+                <span>50+ NGHỆ SĨ</span>
+                <span class="marquee-dot">&#9670;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lineup Section -->
+    <section class="lineup" id="lineup">
+        <div class="section-header">
+            <span class="section-tag">NGHỆ SĨ BIỂU DIỄN</span>
+            <h2 class="section-title">
+                <span class="title-reveal">LINE-UP</span>
+            </h2>
+            <p class="section-desc">Quy tụ những ngôi sao hàng đầu Việt Nam và quốc tế</p>
+        </div>
+
+        <div class="lineup-grid">
+            <div class="lineup-card headliner" data-artist="01">
+                <div class="card-img-wrapper">
+                    <img src="images/sontung.jpg" alt="Son Tung M-TP" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">01</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">HEADLINER</span>
+                    <h3 class="card-name">SƠN TÙNG M-TP</h3>
+                    <p class="card-detail">Ngày 1 &bull; Sân khấu chính &bull; 21:00</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </div>
+
+            <div class="lineup-card headliner" data-artist="02">
+                <div class="card-img-wrapper">
+                    <img src="images/packpink.jpg" alt="BLACKPINK" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">02</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">HEADLINER</span>
+                    <h3 class="card-name">BLACKPINK</h3>
+                    <p class="card-detail">Ngày 2 &bull; Sân khấu chính &bull; 21:00</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </div>
+
+            <div class="lineup-card" data-artist="03">
+                <div class="card-img-wrapper">
+                    <img src="images/denvau.jpg" alt="Den Vau" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">03</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">SPECIAL GUEST</span>
+                    <h3 class="card-name">ĐEN VÂU</h3>
+                    <p class="card-detail">Ngày 1 &bull; Sân khấu chính &bull; 19:30</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </div>
+
+            <div class="lineup-card" data-artist="04">
+                <div class="card-img-wrapper">
+                    <img src="images/hoangthuylinh.jpg" alt="Hoang Thuy Linh" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">04</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">SPECIAL GUEST</span>
+                    <h3 class="card-name">HOÀNG THÙY LINH</h3>
+                    <p class="card-detail">Ngày 2 &bull; Sân khấu chính &bull; 19:30</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </div>
+
+            <div class="lineup-card" data-artist="05">
+                <div class="card-img-wrapper">
+                    <img src="images/toctien.jpg" alt="Tocs Tien" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">05</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">PERFORMER</span>
+                    <h3 class="card-name">TÓCS TIÊN</h3>
+                    <p class="card-detail">Ngày 1 &bull; Sân khấu B &bull; 18:00</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </div>
+
+            <div class="lineup-card" data-artist="06">
+                <div class="card-img-wrapper">
+                    <img src="images/jack.jpg" alt="Jack - J97" class="card-img-photo" loading="lazy">
+                    <div class="card-img-overlay"></div>
+                    <div class="card-number">06</div>
+                </div>
+                <div class="card-info">
+                    <span class="card-tag">PERFORMER</span>
+                    <h3 class="card-name">JACK - J97</h3>
+                    <p class="card-detail">Ngày 2 &bull; Sân khấu B &bull; 18:00</p>
+                </div>
+                <div class="card-hover-line"></div>
+            </div>
+        </div>
+
+        <div class="lineup-more">
+            <span>VÀ HƠN 50+ NGHỆ SĨ KHÁC</span>
+            <div class="lineup-more-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="section-header">
+            <span class="section-tag">TRẢI NGHIỆM</span>
+            <h2 class="section-title">
+                <span class="title-reveal">KHÔNG CHỈ LÀ</span>
+                <span class="title-reveal accent">ÂM NHẠC</span>
+            </h2>
+        </div>
+
+        <div class="exp-grid">
+            <div class="exp-card">
+                <div class="exp-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="24" cy="24" r="20"/>
+                        <path d="M24 14v10l7 7"/>
+                    </svg>
+                </div>
+                <h3>2 Ngày Bùng Nổ</h3>
+                <p>24 giờ âm nhạc không ngừng nghỉ với 3 sân khấu hoạt động đồng thời</p>
+            </div>
+
+            <div class="exp-card">
+                <div class="exp-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 36V20l12-8 12 8v16"/>
+                        <path d="M20 36V28h8v8"/>
+                    </svg>
+                </div>
+                <h3>Sân Khấu Hoành Tráng</h3>
+                <p>Hệ thống âm thanh & ánh sáng đẳng cấp quốc tế, màn hình LED 360 độ</p>
+            </div>
+
+            <div class="exp-card">
+                <div class="exp-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M24 4l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z"/>
+                    </svg>
+                </div>
+                <h3>Khu Vui Chơi & Ẩm Thực</h3>
+                <p>Food court với 50+ gian hàng, khu check-in sống ảo và nhiều hoạt động thú vị</p>
+            </div>
+
+            <div class="exp-card">
+                <div class="exp-icon">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="8" y="8" width="32" height="32" rx="4"/>
+                        <path d="M18 28l4 4 8-8"/>
+                    </svg>
+                </div>
+                <h3>Vé Điện Tử Thông Minh</h3>
+                <p>Check-in nhanh bằng QR code, vòng tay NFC & ứng dụng riêng cho sự kiện</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section">
+        <div class="countdown-bg">
+            <div class="countdown-gradient"></div>
+        </div>
+        <div class="countdown-content">
+            <h2 class="countdown-title">ĐẾM NGƯỢC</h2>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">NGÀY</span>
+                </div>
+                <div class="countdown-sep">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">GIỜ</span>
+                </div>
+                <div class="countdown-sep">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">PHÚT</span>
+                </div>
+                <div class="countdown-sep">:</div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">GIÂY</span>
+                </div>
+            </div>
+            <p class="countdown-note">Số lượng vé có hạn - Đừng bỏ lỡ!</p>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section class="tickets" id="tickets">
+        <div class="section-header">
+            <span class="section-tag">CHỌN VÉ CỦA BẠN</span>
+            <h2 class="section-title">
+                <span class="title-reveal">BẢNG GIÁ VÉ</span>
+            </h2>
+            <p class="section-desc">Nhiều hạng vé phù hợp với mọi nhu cầu</p>
+        </div>
+
+        <div class="tickets-grid">
+            <div class="ticket-card" data-tier="standard">
+                <div class="ticket-header">
+                    <span class="ticket-tier">STANDARD</span>
+                    <div class="ticket-price">
+                        <span class="price-currency">VNĐ</span>
+                        <span class="price-amount">990K</span>
+                    </div>
+                    <span class="ticket-per">/1 ngày</span>
+                </div>
+                <ul class="ticket-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Khu vực GA đứng
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Truy cập 2 sân khấu
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Vé điện tử QR Code
+                    </li>
+                    <li class="disabled">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#475569" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                        Khu vực VIP Lounge
+                    </li>
+                    <li class="disabled">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#475569" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                        Meet & Greet nghệ sĩ
+                    </li>
+                </ul>
+                <a href="#" class="ticket-btn">
+                    <span>CHỌN VÉ NÀY</span>
+                    <span class="ticket-btn-bg"></span>
+                </a>
+                <span class="ticket-remaining">Còn 2,450 vé</span>
+            </div>
+
+            <div class="ticket-card featured" data-tier="vip">
+                <div class="ticket-popular">PHỔ BIẾN NHẤT</div>
+                <div class="ticket-header">
+                    <span class="ticket-tier">VIP</span>
+                    <div class="ticket-price">
+                        <span class="price-currency">VNĐ</span>
+                        <span class="price-amount">2.5TR</span>
+                    </div>
+                    <span class="ticket-per">/1 ngày</span>
+                </div>
+                <ul class="ticket-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Khu vực VIP gần sân khấu
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Truy cập tất cả sân khấu
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        VIP Lounge & Bar miễn phí
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Quà tặng exclusive
+                    </li>
+                    <li class="disabled">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#475569" stroke-width="2"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+                        Meet & Greet nghệ sĩ
+                    </li>
+                </ul>
+                <a href="#" class="ticket-btn primary">
+                    <span>CHỌN VÉ NÀY</span>
+                    <span class="ticket-btn-bg"></span>
+                </a>
+                <span class="ticket-remaining hot">Còn 890 vé - Sắp hết!</span>
+            </div>
+
+            <div class="ticket-card" data-tier="vvip">
+                <div class="ticket-header">
+                    <span class="ticket-tier">VVIP DIAMOND</span>
+                    <div class="ticket-price">
+                        <span class="price-currency">VNĐ</span>
+                        <span class="price-amount">5.9TR</span>
+                    </div>
+                    <span class="ticket-per">/2 ngày</span>
+                </div>
+                <ul class="ticket-features">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Hàng ghế đầu VIP nhất
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Tất cả quyền lợi VIP
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Meet & Greet nghệ sĩ
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Backstage Tour
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#10b981" stroke-width="2"><path d="M3 8l4 4 6-6"/></svg>
+                        Xe đưa đón VIP
+                    </li>
+                </ul>
+                <a href="#" class="ticket-btn">
+                    <span>CHỌN VÉ NÀY</span>
+                    <span class="ticket-btn-bg"></span>
+                </a>
+                <span class="ticket-remaining hot">Chỉ còn 120 vé!</span>
+            </div>
+        </div>
+
+        <div class="tickets-combo">
+            <div class="combo-badge">TIẾT KIỆM 20%</div>
+            <p>Mua combo 2 ngày Standard chỉ <strong>1.590K VNĐ</strong> (tiết kiệm 390K)</p>
+            <a href="#" class="btn btn-primary">MUA COMBO NGAY</a>
+        </div>
+    </section>
+
+    <!-- Venue Section -->
+    <section class="venue" id="venue">
+        <div class="section-header">
+            <span class="section-tag">ĐỊA ĐIỂM</span>
+            <h2 class="section-title">
+                <span class="title-reveal">SÂN VẬN ĐỘNG</span>
+                <span class="title-reveal accent">MỸ ĐÌNH</span>
+            </h2>
+        </div>
+
+        <div class="venue-content">
+            <div class="venue-map">
+                <div class="venue-map-placeholder">
+                    <div class="map-pin">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                            <circle cx="12" cy="9" r="2.5"/>
+                        </svg>
+                    </div>
+                    <div class="map-rings">
+                        <div class="map-ring"></div>
+                        <div class="map-ring"></div>
+                        <div class="map-ring"></div>
+                    </div>
+                    <div class="map-label">SVĐ Quốc Gia Mỹ Đình</div>
+                </div>
+            </div>
+            <div class="venue-details">
+                <div class="venue-detail-item">
+                    <span class="detail-icon">&#128205;</span>
+                    <div>
+                        <h4>Địa chỉ</h4>
+                        <p>Đường Lê Đức Thọ, Mỹ Đình, Nam Từ Liêm, Hà Nội</p>
+                    </div>
+                </div>
+                <div class="venue-detail-item">
+                    <span class="detail-icon">&#128663;</span>
+                    <div>
+                        <h4>Di chuyển</h4>
+                        <p>Bãi đỗ xe miễn phí, Shuttle bus từ trung tâm TP</p>
+                    </div>
+                </div>
+                <div class="venue-detail-item">
+                    <span class="detail-icon">&#9201;</span>
+                    <div>
+                        <h4>Thời gian</h4>
+                        <p>Cổng mở 15:00 - Kết thúc 23:00 mỗi ngày</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="section-header">
+            <span class="section-tag">CÂU HỎI THƯỜNG GẶP</span>
+            <h2 class="section-title">
+                <span class="title-reveal">FAQ</span>
+            </h2>
+        </div>
+
+        <div class="faq-list">
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Tôi có thể mua tối đa bao nhiêu vé?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                    <p>Mỗi tài khoản có thể mua tối đa 4 vé cho mỗi hạng. Nếu bạn cần mua số lượng lớn hơn cho nhóm, vui lòng liên hệ hotline để được hỗ trợ.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Chính sách hoàn vé như thế nào?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                    <p>Vé có thể hoàn trước ngày 01/08/2026 với phí hoàn 10%. Sau ngày này, vé không được hoàn nhưng có thể chuyển nhượng cho người khác.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Có giới hạn độ tuổi không?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                    <p>Sự kiện dành cho khán giả từ 12 tuổi trở lên. Khán giả dưới 16 tuổi cần có người lớn đi kèm.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>Được mang những gì vào khu vực sự kiện?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" hidden>
+                    <p>Cho phép mang điện thoại, ví, và chai nước rỗng. Không được mang đồ ăn bên ngoài, máy ảnh chuyên nghiệp, và các vật dụng nguy hiểm.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="final-cta">
+        <div class="final-cta-bg">
+            <div class="cta-gradient-1"></div>
+            <div class="cta-gradient-2"></div>
+        </div>
+        <div class="final-cta-content">
+            <h2 class="final-cta-title">
+                <span class="title-reveal">SẴN SÀNG</span>
+                <span class="title-reveal accent">BÙNG NỔ?</span>
+            </h2>
+            <p class="final-cta-desc">Hơn 30,000 khán giả đã đặt vé. Đừng là người cuối cùng!</p>
+            <a href="#tickets" class="btn btn-primary btn-large">
+                <span class="btn-text">ĐẶT VÉ NGAY - CHỈ TỪ 990K</span>
+                <span class="btn-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </span>
+                <span class="btn-bg"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="logo-text">SOUND<span class="logo-accent">WAVE</span></span>
+                <p>Đại nhạc hội lớn nhất Việt Nam 2026</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>SỰ KIỆN</h4>
+                    <a href="#">Line-up đầy đủ</a>
+                    <a href="#">Lịch trình</a>
+                    <a href="#">Bản đồ sự kiện</a>
+                </div>
+                <div class="footer-col">
+                    <h4>HỖ TRỢ</h4>
+                    <a href="#">Liên hệ</a>
+                    <a href="#">Điều khoản</a>
+                    <a href="#">Chính sách bảo mật</a>
+                </div>
+                <div class="footer-col">
+                    <h4>THEO DÕI</h4>
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">TikTok</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SOUNDWAVE. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
